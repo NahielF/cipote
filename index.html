@@ -1,0 +1,410 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AutoElite Belgium | Coches de ocasión y nuevos en Bélgica</title>
+<meta name="description" content="AutoElite Belgium - Tu concesionario de confianza en Bélgica. Coches nuevos y de ocasión, financiación, garantía y entrega a domicilio.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+<!-- TOP BAR -->
+<div class="topbar">
+  <div class="container topbar-inner">
+    <div class="topbar-info">
+      <span>📍 Chaussée de Louvain 245, 1140 Bruselas</span>
+      <span>📞 +32 2 555 47 89</span>
+      <span>✉️ info@autoelitebelgium.be</span>
+    </div>
+    <div class="topbar-social">
+      <a href="#" aria-label="Facebook">FB</a>
+      <a href="#" aria-label="Instagram">IG</a>
+      <a href="#" aria-label="LinkedIn">IN</a>
+    </div>
+  </div>
+</div>
+
+<!-- HEADER -->
+<header class="header" id="header">
+  <div class="container header-inner">
+    <a href="#" class="logo">Auto<span>Elite</span> <small>Belgium</small></a>
+    <nav class="nav" id="nav">
+      <a href="#inicio">Inicio</a>
+      <a href="#stock">Vehículos</a>
+      <a href="#servicios">Servicios</a>
+      <a href="#nosotros">Nosotros</a>
+      <a href="#testimonios">Opiniones</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
+    <div class="header-actions">
+      <a href="#contacto" class="btn btn-primary">Solicitar información</a>
+      <button class="burger" id="burger" aria-label="Abrir menú">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero" id="inicio">
+  <div class="hero-overlay"></div>
+  <div class="container hero-content">
+    <p class="eyebrow">Concesionario multimarca desde 2009</p>
+    <h1>Encuentra el coche perfecto <span>en toda Bélgica</span></h1>
+    <p class="hero-sub">Más de 500 vehículos nuevos y de ocasión, revisados y garantizados. Financiación a medida y entrega en toda Europa.</p>
+
+    <form class="search-box" id="searchBox">
+      <div class="field">
+        <label>Marca</label>
+        <select>
+          <option>Todas las marcas</option>
+          <option>BMW</option>
+          <option>Mercedes-Benz</option>
+          <option>Audi</option>
+          <option>Volkswagen</option>
+          <option>Renault</option>
+          <option>Peugeot</option>
+        </select>
+      </div>
+      <div class="field">
+        <label>Tipo</label>
+        <select>
+          <option>Todos los tipos</option>
+          <option>Berlina</option>
+          <option>SUV</option>
+          <option>Familiar</option>
+          <option>Deportivo</option>
+          <option>Eléctrico</option>
+        </select>
+      </div>
+      <div class="field">
+        <label>Presupuesto máx.</label>
+        <select>
+          <option>Sin límite</option>
+          <option>10.000 €</option>
+          <option>20.000 €</option>
+          <option>35.000 €</option>
+          <option>50.000 €+</option>
+        </select>
+      </div>
+      <button type="submit" class="btn btn-accent">Buscar vehículo</button>
+    </form>
+
+    <div class="hero-stats">
+      <div><strong>500+</strong><span>Vehículos en stock</span></div>
+      <div><strong>15</strong><span>Años de experiencia</span></div>
+      <div><strong>12.000+</strong><span>Clientes satisfechos</span></div>
+      <div><strong>4.8/5</strong><span>Valoración media</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- BRANDS STRIP -->
+<section class="brands">
+  <div class="container brands-inner">
+    <span>BMW</span><span>MERCEDES-BENZ</span><span>AUDI</span><span>VOLKSWAGEN</span><span>PEUGEOT</span><span>RENAULT</span><span>VOLVO</span>
+  </div>
+</section>
+
+<!-- STOCK / VEHICLES -->
+<section class="section" id="stock">
+  <div class="container">
+    <div class="section-head">
+      <p class="eyebrow">Nuestro stock</p>
+      <h2>Vehículos destacados</h2>
+      <p class="section-sub">Selección revisada por nuestros mecánicos, con garantía incluida y posibilidad de financiación.</p>
+    </div>
+
+    <div class="filter-tabs" id="filterTabs">
+      <button class="tab active" data-filter="all">Todos</button>
+      <button class="tab" data-filter="suv">SUV</button>
+      <button class="tab" data-filter="berlina">Berlina</button>
+      <button class="tab" data-filter="electrico">Eléctrico</button>
+      <button class="tab" data-filter="familiar">Familiar</button>
+    </div>
+
+    <div class="car-grid" id="carGrid">
+
+      <article class="car-card" data-cat="suv">
+        <div class="car-badge">Ocasión</div>
+        <img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=600&q=80" alt="BMW X5 SUV">
+        <div class="car-body">
+          <h3>BMW X5 xDrive30d</h3>
+          <p class="car-specs">2021 · 48.000 km · Diésel · Automático</p>
+          <div class="car-footer">
+            <span class="price">39.900 €</span>
+            <a href="#contacto" class="btn btn-outline sm">Ver detalles</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="car-card" data-cat="electrico">
+        <div class="car-badge new">Nuevo</div>
+        <img src="https://images.unsplash.com/photo-1560958089-b8a1929cea89?auto=format&fit=crop&w=600&q=80" alt="Coche eléctrico">
+        <div class="car-body">
+          <h3>Volkswagen ID.4 Pro</h3>
+          <p class="car-specs">2024 · 0 km · Eléctrico · Automático</p>
+          <div class="car-footer">
+            <span class="price">44.500 €</span>
+            <a href="#contacto" class="btn btn-outline sm">Ver detalles</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="car-card" data-cat="berlina">
+        <div class="car-badge">Ocasión</div>
+        <img src="https://images.unsplash.com/photo-1555215695-3004980ad54e?auto=format&fit=crop&w=600&q=80" alt="Mercedes Clase C">
+        <div class="car-body">
+          <h3>Mercedes-Benz Clase C</h3>
+          <p class="car-specs">2020 · 62.000 km · Diésel · Automático</p>
+          <div class="car-footer">
+            <span class="price">28.750 €</span>
+            <a href="#contacto" class="btn btn-outline sm">Ver detalles</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="car-card" data-cat="familiar">
+        <div class="car-badge">Ocasión</div>
+        <img src="https://images.unsplash.com/photo-1541899481282-d53bffe3c35d?auto=format&fit=crop&w=600&q=80" alt="Familiar Volvo">
+        <div class="car-body">
+          <h3>Volvo V60 Familiar</h3>
+          <p class="car-specs">2022 · 31.000 km · Híbrido · Automático</p>
+          <div class="car-footer">
+            <span class="price">33.200 €</span>
+            <a href="#contacto" class="btn btn-outline sm">Ver detalles</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="car-card" data-cat="suv">
+        <div class="car-badge">Ocasión</div>
+        <img src="https://images.unsplash.com/photo-1519641471654-76ce0107ad1b?auto=format&fit=crop&w=600&q=80" alt="Audi Q3">
+        <div class="car-body">
+          <h3>Audi Q3 35 TDI</h3>
+          <p class="car-specs">2021 · 45.500 km · Diésel · Manual</p>
+          <div class="car-footer">
+            <span class="price">27.400 €</span>
+            <a href="#contacto" class="btn btn-outline sm">Ver detalles</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="car-card" data-cat="berlina">
+        <div class="car-badge new">Nuevo</div>
+        <img src="https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&w=600&q=80" alt="Audi A4">
+        <div class="car-body">
+          <h3>Audi A4 Avant 40 TFSI</h3>
+          <p class="car-specs">2024 · 500 km · Gasolina · Automático</p>
+          <div class="car-footer">
+            <span class="price">46.900 €</span>
+            <a href="#contacto" class="btn btn-outline sm">Ver detalles</a>
+          </div>
+        </div>
+      </article>
+
+    </div>
+
+    <div class="center-cta">
+      <a href="#contacto" class="btn btn-primary lg">Ver todo el stock</a>
+    </div>
+  </div>
+</section>
+
+<!-- WHY US -->
+<section class="section alt" id="servicios">
+  <div class="container">
+    <div class="section-head">
+      <p class="eyebrow">Por qué elegirnos</p>
+      <h2>Servicios pensados para ti</h2>
+      <p class="section-sub">Te acompañamos en todo el proceso de compra, desde la elección hasta la matriculación.</p>
+    </div>
+
+    <div class="features-grid">
+      <div class="feature-card">
+        <div class="feature-icon">🔧</div>
+        <h3>Revisión de 150 puntos</h3>
+        <p>Cada vehículo pasa un control técnico exhaustivo antes de ponerse a la venta.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon">💳</div>
+        <h3>Financiación flexible</h3>
+        <p>Planes de pago adaptados a tu presupuesto, con respuesta en menos de 24h.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon">🛡️</div>
+        <h3>Garantía hasta 24 meses</h3>
+        <p>Compra con tranquilidad gracias a nuestra garantía extendida europea.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon">🚚</div>
+        <h3>Entrega a domicilio</h3>
+        <p>Llevamos tu coche nuevo hasta la puerta de casa en toda Bélgica y países limítrofes.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon">🔄</div>
+        <h3>Recompra de tu coche</h3>
+        <p>Tasamos tu vehículo actual y lo descontamos del precio final.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon">📄</div>
+        <h3>Gestión de matriculación</h3>
+        <p>Nos encargamos de todo el papeleo administrativo por ti.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section class="section about" id="nosotros">
+  <div class="container about-grid">
+    <div class="about-media">
+      <img src="https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?auto=format&fit=crop&w=700&q=80" alt="Showroom AutoElite Belgium">
+    </div>
+    <div class="about-text">
+      <p class="eyebrow">Sobre nosotros</p>
+      <h2>15 años acercando el coche ideal a cada cliente belga</h2>
+      <p>AutoElite Belgium nació en Bruselas en 2009 con una idea simple: hacer que comprar un coche sea rápido, transparente y sin sorpresas. Hoy contamos con un equipo de más de 30 profesionales y un showroom de 4.000 m².</p>
+      <ul class="check-list">
+        <li>Más de 12.000 vehículos entregados en toda Europa</li>
+        <li>Equipo técnico certificado por las principales marcas</li>
+        <li>Atención personalizada en español, francés, neerlandés e inglés</li>
+        <li>Compra 100% online con firma digital del contrato</li>
+      </ul>
+      <a href="#contacto" class="btn btn-primary">Conócenos mejor</a>
+    </div>
+  </div>
+</section>
+
+<!-- STATS BANNER -->
+<section class="stats-banner">
+  <div class="container stats-grid">
+    <div><strong data-count="500">0</strong><span>Vehículos en stock</span></div>
+    <div><strong data-count="15">0</strong><span>Años de experiencia</span></div>
+    <div><strong data-count="12000">0</strong><span>Clientes satisfechos</span></div>
+    <div><strong data-count="98">0</strong><span>% de recomendación</span></div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="section" id="testimonios">
+  <div class="container">
+    <div class="section-head">
+      <p class="eyebrow">Testimonios</p>
+      <h2>Lo que dicen nuestros clientes</h2>
+    </div>
+
+    <div class="testimonial-slider" id="testimonialSlider">
+      <div class="testimonial active">
+        <p>"Proceso rapidísimo y sin letra pequeña. Me entregaron el coche en casa en menos de una semana."</p>
+        <div class="testimonial-author">
+          <strong>Julie Meunier</strong><span>Bruselas</span>
+        </div>
+      </div>
+      <div class="testimonial">
+        <p>"El equipo me asesoró en todo momento y la financiación fue mucho mejor que en el banco."</p>
+        <div class="testimonial-author">
+          <strong>Thomas Van Damme</strong><span>Amberes</span>
+        </div>
+      </div>
+      <div class="testimonial">
+        <p>"Vendí mi coche antiguo y compré uno nuevo el mismo día. Atención excelente de principio a fin."</p>
+        <div class="testimonial-author">
+          <strong>Sofía Herrera</strong><span>Lieja</span>
+        </div>
+      </div>
+    </div>
+    <div class="testimonial-dots" id="testimonialDots"></div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="cta-banner">
+  <div class="container cta-inner">
+    <div>
+      <h2>¿Listo para encontrar tu próximo coche?</h2>
+      <p>Nuestro equipo te ayuda a elegir el vehículo ideal según tus necesidades y presupuesto.</p>
+    </div>
+    <a href="#contacto" class="btn btn-accent lg">Contactar ahora</a>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="section" id="contacto">
+  <div class="container contact-grid">
+    <div class="contact-info">
+      <p class="eyebrow">Contacto</p>
+      <h2>Hablemos de tu próximo coche</h2>
+      <p class="section-sub">Rellena el formulario o visítanos en nuestro showroom en Bruselas.</p>
+      <ul class="contact-list">
+        <li><strong>Dirección</strong>Chaussée de Louvain 245, 1140 Bruselas, Bélgica</li>
+        <li><strong>Teléfono</strong>+32 2 555 47 89</li>
+        <li><strong>Email</strong>info@autoelitebelgium.be</li>
+        <li><strong>Horario</strong>Lun–Sáb: 9:00–19:00</li>
+      </ul>
+    </div>
+    <form class="contact-form">
+      <div class="form-row">
+        <input type="text" placeholder="Nombre completo" required>
+        <input type="email" placeholder="Correo electrónico" required>
+      </div>
+      <div class="form-row">
+        <input type="tel" placeholder="Teléfono">
+        <input type="text" placeholder="Vehículo de interés">
+      </div>
+      <textarea rows="4" placeholder="Cuéntanos qué buscas..."></textarea>
+      <button type="submit" class="btn btn-primary lg">Enviar solicitud</button>
+    </form>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="container footer-grid">
+    <div class="footer-col">
+      <a href="#" class="logo footer-logo">Auto<span>Elite</span> <small>Belgium</small></a>
+      <p>Tu concesionario multimarca de confianza en Bélgica. Coches nuevos y de ocasión con garantía.</p>
+      <div class="footer-social">
+        <a href="#">FB</a><a href="#">IG</a><a href="#">IN</a>
+      </div>
+    </div>
+    <div class="footer-col">
+      <h4>Navegación</h4>
+      <a href="#inicio">Inicio</a>
+      <a href="#stock">Vehículos</a>
+      <a href="#servicios">Servicios</a>
+      <a href="#nosotros">Nosotros</a>
+      <a href="#contacto">Contacto</a>
+    </div>
+    <div class="footer-col">
+      <h4>Servicios</h4>
+      <a href="#servicios">Financiación</a>
+      <a href="#servicios">Garantía extendida</a>
+      <a href="#servicios">Entrega a domicilio</a>
+      <a href="#servicios">Recompra de vehículo</a>
+    </div>
+    <div class="footer-col">
+      <h4>Newsletter</h4>
+      <p>Recibe las últimas novedades y ofertas exclusivas.</p>
+      <form class="newsletter-form">
+        <input type="email" placeholder="Tu email">
+        <button type="submit">Suscribirse</button>
+      </form>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <div class="container footer-bottom-inner">
+      <span>© 2026 AutoElite Belgium. Todos los derechos reservados.</span>
+      <span>Sitio de demostración con fines educativos — no afiliado a terceros.</span>
+    </div>
+  </div>
+</footer>
+
+<button class="back-to-top" id="backToTop" aria-label="Volver arriba">↑</button>
+
+<script src="assets/js/script.js"></script>
+</body>
+</html>
